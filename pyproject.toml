@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiogram-devtools"
+version = "0.1.0"
+description = "Development-time debugging and introspection toolbar for aiogram 3 bots"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "aiogram-devtools contributors" }]
+keywords = ["aiogram", "telegram", "bot", "debug", "devtools", "toolbar", "introspection"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Web Environment",
+    "Framework :: AsyncIO",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Debuggers",
+    "Topic :: Communications :: Chat",
+    "Typing :: Typed",
+]
+dependencies = [
+    "aiogram>=3.0",
+    "aiohttp>=3.9",
+]
+
+[project.optional-dependencies]
+sqlalchemy = ["sqlalchemy>=2.0"]
+httpx = ["httpx>=0.27"]
+dev = [
+    "pytest>=8.2",
+    "pytest-asyncio>=0.23",
+    "hypothesis>=6.100",
+]
+
+[project.urls]
+Homepage = "https://github.com/your-org/aiogram-devtools"
+Repository = "https://github.com/your-org/aiogram-devtools"
+Issues = "https://github.com/your-org/aiogram-devtools/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["aiogram_devtools*"]
+
+[tool.setuptools.package-data]
+aiogram_devtools = ["web/static/*.html", "web/static/*.js"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.hypothesis]
+suppress_health_check = ["too_slow"]
