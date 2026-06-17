@@ -41,9 +41,9 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/your-org/aiogram-devtools"
-Repository = "https://github.com/your-org/aiogram-devtools"
-Issues = "https://github.com/your-org/aiogram-devtools/issues"
+Homepage = "https://github.com/jzombie971/aiogram-devtools"
+Repository = "https://github.com/jzombie971/aiogram-devtools"
+Issues = "https://github.com/jzombie971/aiogram-devtools/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]

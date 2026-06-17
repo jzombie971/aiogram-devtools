@@ -9,6 +9,7 @@ FSM state, dependency injection, SQL queries, outbound HTTP calls and errors.
 
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![aiogram](https://img.shields.io/badge/aiogram-3.x-blue)
+![PyPI](https://img.shields.io/pypi/v/aiogram-devtools)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
@@ -179,7 +180,7 @@ panel as trusted-local only.
 ## Development
 
 ```bash
-git clone https://github.com/your-org/aiogram-devtools
+git clone https://github.com/jzombie971/aiogram-devtools
 cd aiogram-devtools
 pip install -e ".[dev,sqlalchemy,httpx]"
 pytest
